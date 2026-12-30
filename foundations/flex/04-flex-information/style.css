@@ -12,6 +12,28 @@ img {
   font-weight: 900;
 }
 
+.information-section {
+    display: grid;
+    gap: 32px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.plants {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 52px;
+}
+
+.item {
+    width: 200px;
+    text-align: center;
+}
+
 /* do not edit this footer */
 .footer {
   position: fixed;
